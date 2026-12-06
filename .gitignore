@@ -1,0 +1,10 @@
+# 你真实在用的配置文件永远不要提交进公开仓库：
+# 里面有账号、资产、业务参数和个人信息。
+AGENTS.md
+MEMORY.md
+memory/
+USER.md
+IDENTITY.md
+*.env
+*secret*
+*credential*
